@@ -1,0 +1,2 @@
+GLOBAL: scripts/airjump/global.lua
+PLAYER: scripts/airjump/player.lua
